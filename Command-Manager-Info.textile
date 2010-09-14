@@ -1,0 +1,81 @@
+h1. Introduction
+
+Command Managers can have Sub-Command Managers.
+
+There are 2 global Command Managers, userCommandManager and adminCommandManager.
+
+Account and ServerTypes also define command managers.
+
+When looking for a command, UserSocket checks the Account Command Manager, as such Command Managers are referenced as such:
+
+  * Account
+     ** userCommandManager
+     ** adminCommandManager (Only if Admin)
+     ** ServerType Command Manager (Optional)
+
+A Command Manager will not allow 2 equal sub Command Managers (It will also not allow itself to be a subCommandManager), such that this layout will not be possible:
+  * CommandManager1
+     ** CommandManager2
+     ** CommandManager2
+     ** CommandManager3
+
+or
+
+  * CommandManager1
+     ** CommandManager2
+     ** CommandManager1
+     ** CommandManager3
+
+CommandManagers will also try to prevent any form of recursion (a Command Manager will not add a subComandManager if it is possible to access itself, or any other manager accessible ia subManagers), such that:
+
+  * CommandManager1
+     ** CommandManager2
+        *** CommandManager4
+     ** CommandManager3
+
+can not become:
+
+  * CommandManager1
+     ** CommandManager2
+        *** CommandManager4
+     ** CommandManager3
+     ** CommandManager4
+
+and neither can
+
+  * CommandManager1
+     ** CommandManager3
+     ** CommandManager4
+
+become:
+
+  * CommandManager1
+     ** CommandManager2
+        *** CommandManager4
+     ** CommandManager3
+     ** CommandManager4
+
+However,
+
+  * CommandManager1
+     ** CommandManager2
+     ** CommandManager3
+     ** CommandManager4
+
+can become:
+
+  * CommandManager1
+     ** CommandManager2
+        *** CommandManager4
+     ** CommandManager3
+     ** CommandManager4
+
+but not:
+
+  * CommandManager1
+     ** CommandManager2
+        *** CommandManager1
+     ** CommandManager3
+     ** CommandManager4
+
+To prevent any accidental recursion from causing a stack overflow, the static field nestingLimit is used. This variable is used by getCommand() and is an upper limit for the amount of nested calls to getCommand() allowed.
