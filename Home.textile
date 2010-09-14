@@ -18,7 +18,5 @@ h2. External Files
 
 DFBnc makes use of files from other projects, which are automatically downloaded when using svn.
 The projects used are:
-# "DMDirc":http://dmdirc.com/ (irc parser)
+# "DMDirc":http://dmdirc.com/ (irc parser, some utilities)
 # "DF Libs":http://code.google.com/p/dflibs/ (cliparser and logger)
-
-All 3 of the used parts are coded by me, but are part of other projects I am a developer for.DFBnc
