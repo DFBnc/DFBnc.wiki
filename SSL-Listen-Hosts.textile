@@ -1,0 +1,28 @@
+h1. Introduction
+
+DFBnc allows for SSL Listen Hosts aswell as normal plain-text Listen Hosts. This allows you to encrypt your bouncer connection, without needing to use SSH Tunneling, this quick guide shows you how.
+
+h1. Keys and KeyStores
+
+Before you can use SSL Listen Hosts, you need to setup a key and keystore. This can be done by running something like the following command:
+
+bc. keytool -genkey -validity 365 -keystore "keystore.ks" -storepass "storePassword" -keypass "keyPassword" -alias "default" -dname "CN=Dataforce's Bouncer, OU=BNC, O=Dataforce, L=Bangor, S=Gwynedd, C=GB"
+
+This will attempt to create a new KeyStore called keystore.ks with the password of "storePassword" (or open an existing keystore with the same name/pass) and then It will create a new key called "default" with the password "keyPassword" and the details provided in dname. The key will be valid for 365 days (1 year).
+
+This creates a self-signed certificate (non self-signed certs are beyond the scope of this guide) which some IRC Clients might complain about, however they should still accept the certificate and it doesn't stop your session being encrypted.
+
+h1. Bouncer Configuration
+
+Once you have done this, you need to setup your bouncer config. This is done by adding 3 new entries to DFBnc.conf:
+
+bc. ssl.keystore=keystore.ks
+ssl.storepass=storePassword
+ssl.keypass=keyPassword
+
+
+Once this is done, DFBnc is ready to allow SSL Listenhosts, simply prepend the port in general.listenhost with a + to make the host ssl.
+
+This would create 2 listen hosts, 1 non-ssl (port 33262) and 1 ssl (port 33263) both listening on all interfaces:
+
+bc. general.listenhost=0.0.0.0:33262\n0.0.0.0:+33263
