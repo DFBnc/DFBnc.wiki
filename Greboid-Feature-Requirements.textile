@@ -1,4 +1,6 @@
-h1. Randomly let me know and not bug server for
+h1. Greboid Feature Requirements
+
+h2. Randomly let me know and not bug server for
 
   * -[Must] my away status-
   * -[Must] 001-005-
@@ -12,17 +14,17 @@ h1. Randomly let me know and not bug server for
   * -[Must] current nick-
   * -[Must] current host-
 
-h1. Features
+h2. Features
   * [Extras] Dcc proxying? if so global command to disable aswell as client specific!
 
-h1. Commands
+h2. Commands
   * [Extras] Admin Commands
      * [Extras] Broadcasts
      * [Extras] Edit all global settings
   * Client Commands
      * [Important] Manage all account settings
 
-h1. Global Settings
+h2. Global Settings
   * [Extras] Suspended user list
   * [Extras] Admin user list
   * [Extras] Logging enable
@@ -48,7 +50,7 @@ h1. Global Settings
   * -[Extras] Default Password Algorithm- Not doing.
   * -[Extras] Allowed Password algorithm list- Not doing.
 
-h1. Per Account Settings
+h2. Per Account Settings
   * -[Must] Login-
   * -[Must] Password-
   * [Extras] Logging enable
