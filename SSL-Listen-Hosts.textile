@@ -1,8 +1,10 @@
-h1. Introduction
+h1. SSL listen hosts
+
+h2. Introduction
 
 DFBnc allows for SSL Listen Hosts aswell as normal plain-text Listen Hosts. This allows you to encrypt your bouncer connection, without needing to use SSH Tunneling, this quick guide shows you how.
 
-h1. Keys and KeyStores
+h2. Keys and KeyStores
 
 Before you can use SSL Listen Hosts, you need to setup a key and keystore. This can be done by running something like the following command:
 
@@ -12,7 +14,7 @@ This will attempt to create a new KeyStore called keystore.ks with the password 
 
 This creates a self-signed certificate (non self-signed certs are beyond the scope of this guide) which some IRC Clients might complain about, however they should still accept the certificate and it doesn't stop your session being encrypted.
 
-h1. Bouncer Configuration
+h2. Bouncer Configuration
 
 Once you have done this, you need to setup your bouncer config. This is done by adding 3 new entries to DFBnc.conf:
 
