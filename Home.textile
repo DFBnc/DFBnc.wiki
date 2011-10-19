@@ -1,4 +1,6 @@
-h1. This project is for the *JAVA* version of DFBnc (Read below for delphi/pascal)
+h1. Home
+
+This project is for the *JAVA* version of DFBnc (Read below for delphi/pascal)
 
 h2. History
 
