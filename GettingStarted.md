@@ -22,7 +22,7 @@ After this you will have dfbnc in ~/dfbnc and it can be run like so:
 java -jar dfbnc.jar
 ```
 
-You can then close this with `ctrl+c`, this will create the default config file which can be edited to change the listen ports etc.
+You can then close this with `ctrl+c`, this will create the default config file as `~/dfbnc/DFBnc/dfbnc.conf` which can be edited to change the listen ports etc.
 
 Once you are happy with this, you can run it with:
 `java -jar dfbnc.jar --background`
