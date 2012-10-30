@@ -51,3 +51,5 @@ An example of commands to run to get started:
 ```
 
 You can then connect to the server with: `/raw dfbnc connect`
+
+You should also make sure to do `/raw dfbnc saveconfig` to make sure the config is saved to disk in case the BNC does not exit cleanly (there is no auto-saving of config data)
