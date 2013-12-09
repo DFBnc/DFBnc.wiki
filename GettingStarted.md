@@ -1,6 +1,6 @@
 # Prerequisites
 
-To use DFBnc you will need git and a recent (1.6 or later) jvm.
+To use DFBnc you will need git and a recent (1.7 or later) jvm.
 
 # Getting the source
 
