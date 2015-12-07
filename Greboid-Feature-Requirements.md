@@ -25,8 +25,8 @@
     * [Important] Manage all account settings
 
 ## Global Settings
-  * [Extras] Suspended user list
-  * [Extras] Admin user list
+  * ~~[Extras] Suspended user list~~ - `/dfbnc show users | i [Suspended`
+  * ~~[Extras] Admin user list~~ - `/dfbnc show users | i [Admin`
   * [Extras] Logging enable
   * [Extras] Lock server list (3 way, Yes, No, Part)
      * [Extras] Server list (for the above)
@@ -46,7 +46,7 @@
   * ~~[Must] Listen port~~
   * ~~[Extras] Backlog enable~~
   * ~~[Extras] Backlog max size~~
-  * user directory (not sure its needed, depend show you're going to implement users and dcc and things)
+  * ~~user directory (not sure its needed, depend show you're going to implement users and dcc and things)~~
   * ~~[Extras] Default Password Algorithm~~ Not doing.
   * ~~[Extras] Allowed Password algorithm list~~ Not doing.
 
@@ -72,3 +72,4 @@
   * ~~[Extras] On attatch perform~~
   * ~~[Extras] On detatch perform~~
   * [Important] Regain Offline nick
+  * ~~[Important] Regain Online nick~~
