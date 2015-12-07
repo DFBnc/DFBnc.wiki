@@ -54,7 +54,7 @@
   * ~~[Must] Login~~
   * ~~[Must] Password~~
   * [Extras] Logging enable
-  * Log format
+    * Log format
   * [Extras] Log list
   * ~~[Extras] Backlog enable~~
   * ~~[Extras] Backlog size~~
