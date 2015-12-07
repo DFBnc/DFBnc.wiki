@@ -20,9 +20,9 @@
 ## Commands
   * [Extras] Admin Commands
     * [Extras] Broadcasts
-    * [Extras] Edit all global settings
-  * Client Commands
-    * [Important] Manage all account settings
+    * ~~[Extras] Edit all global settings~~
+  * ~~Client Commands~~
+    * ~~[Important] Manage all account settings~~
 
 ## Global Settings
   * ~~[Extras] Suspended user list~~ - `/dfbnc show users | i [Suspended`
