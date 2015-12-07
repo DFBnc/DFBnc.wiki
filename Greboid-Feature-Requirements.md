@@ -1,30 +1,30 @@
-h1. Greboid Feature Requirements
+# Greboid Feature Requirements
 
-h2. Randomly let me know and not bug server for
+## Randomly let me know and not bug server for
 
-  * -[Must] my away status-
-  * -[Must] 001-005-
-  * -[Must] channels + users-
-  * -[Must] channel modes-
-  * -[Must] channel topics-
-  * -[Must] user modes-
-  * -[Important] topic timestamp-
-  * -[Important] topic creator-
-  * -[Important] channel timestamp-
-  * -[Must] current nick-
-  * -[Must] current host-
+  * ~~[Must] my away status~~
+  * ~~[Must] 001-005~~
+  * ~~[Must] channels + users~~
+  * ~~[Must] channel modes~~
+  * ~~[Must] channel topics~~
+  * ~~[Must] user modes~~
+  * ~~[Important] topic timestamp~~
+  * ~~[Important] topic creator~~
+  * ~~[Important] channel timestamp~~
+  * ~~[Must] current nick~~
+  * ~~[Must] current host~~
 
-h2. Features
+## Features
   * [Extras] Dcc proxying? if so global command to disable aswell as client specific!
 
-h2. Commands
+## Commands
   * [Extras] Admin Commands
-     * [Extras] Broadcasts
-     * [Extras] Edit all global settings
+    * [Extras] Broadcasts
+    * [Extras] Edit all global settings
   * Client Commands
-     * [Important] Manage all account settings
+    * [Important] Manage all account settings
 
-h2. Global Settings
+## Global Settings
   * [Extras] Suspended user list
   * [Extras] Admin user list
   * [Extras] Logging enable
@@ -42,33 +42,33 @@ h2. Global Settings
            * if part locked allow users to add/remove channels to their own list but not remove the global ones
   * [Important] Limited server list (global limit on the total number of connections to a specific server/set of servers)
   * [Important] Banned server list
-  * -[Must] Listen host-
-  * -[Must] Listen port-
-  * [Extras] Backlog enable
-  * [Extras] Backlog max size
+  * ~~[Must] Listen host~~
+  * ~~[Must] Listen port~~
+  * ~~[Extras] Backlog enable~~
+  * ~~[Extras] Backlog max size~~
   * user directory (not sure its needed, depend show you're going to implement users and dcc and things)
-  * -[Extras] Default Password Algorithm- Not doing.
-  * -[Extras] Allowed Password algorithm list- Not doing.
+  * ~~[Extras] Default Password Algorithm~~ Not doing.
+  * ~~[Extras] Allowed Password algorithm list~~ Not doing.
 
-h2. Per Account Settings
-  * -[Must] Login-
-  * -[Must] Password-
+## Per Account Settings
+  * ~~[Must] Login~~
+  * ~~[Must] Password~~
   * [Extras] Logging enable
   * Log format
   * [Extras] Log list
-  * [Extras] Backlog enable
-  * [Extras] Backlog size
+  * ~~[Extras] Backlog enable~~
+  * ~~[Extras] Backlog size~~
   * [Must] Offline version reply
   * [Must] Offline away reason (If existing reason is there maintain, or have setting)
   * [Extras] Offline nick
   * [Must] Online nick
-  * -[Must] Server list-
-  * -[Must] Channel list (not needed if theres a perform)- Handled by performs
+  * ~~[Must] Server list~~
+  * ~~[Must] Channel list (not needed if theres a perform)~~ Handled by performs
   * [Must] Auto (re)connect to server
   * [Important] Auto join channels on (re)connect
   * [Extras] Auto part channels on detatch (3 way, off, part on detatch, part on detatch + rejoin on attach)
-  * -[Must] On (re)connect perform-
+  * ~~[Must] On (re)connect perform~~
   * [Must] Restore previous state on reconnect
-  * -[Extras] On attatch perform-
-  * -[Extras] On detatch perform-
+  * ~~[Extras] On attatch perform~~
+  * ~~[Extras] On detatch perform~~
   * [Important] Regain Offline nick
