@@ -23,3 +23,12 @@
 
     /raw dfbnc serverset backbuffer <number of lines>
     /raw dfbnc serverset privatebackbuffer <number of lines>
+
+## Create a subclient with a different password
+
+    /raw dfbnc password <user>+<client> <password>
+    /connect ircs://<user>+<client>:<password>@.../
+
+## Limit which channels a subclient can see
+
+    /raw dfbnc channelwhitelist <subclient> add <channel1>
