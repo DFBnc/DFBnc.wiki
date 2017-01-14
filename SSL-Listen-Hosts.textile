@@ -8,7 +8,7 @@ h2. Keys and KeyStores
 
 Before you can use SSL Listen Hosts, you need to setup a key and keystore. This can be done by running something like the following command:
 
-bc. keytool -genkey -validity 365 -keystore "keystore.ks" -storepass "storePassword" -keypass "keyPassword" -alias "default" -dname "CN=Dataforce's Bouncer, OU=BNC, O=Dataforce, L=Bangor, S=Gwynedd, C=GB"
+bc. keytool -genkey -validity 365 -keystore "keystore.ks" -storepass "storePassword" -keypass "keyPassword" -alias "default" -dname "CN=Dataforce's Bouncer, OU=BNC, O=Dataforce, L=Manchester, S=Manchester, C=GB"
 
 This will attempt to create a new KeyStore called keystore.ks with the password of "storePassword" (or open an existing keystore with the same name/pass) and then It will create a new key called "default" with the password "keyPassword" and the details provided in dname. The key will be valid for 365 days (1 year).
 
