@@ -11,7 +11,7 @@ mkdir -p ~/dfbnc/source
 cd ~/dfbnc/source
 git clone git://github.com/ShaneMcC/DFBnc.git .
 git submodules update --init
-ant clean jar
+./gradlew jar
 cp dist/dfbnc.jar ../
 ```
 
