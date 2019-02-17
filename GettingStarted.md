@@ -10,7 +10,7 @@ Getting the source and compiling it should be a matter of doing something like t
 mkdir -p ~/dfbnc/source
 cd ~/dfbnc/source
 git clone git://github.com/ShaneMcC/DFBnc.git .
-git submodules update --init
+git submodule update --init
 ./gradlew jar
 cp dist/dfbnc.jar ../
 ```
