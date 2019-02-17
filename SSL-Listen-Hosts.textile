@@ -8,7 +8,7 @@ h2. Keys and KeyStores
 
 Before you can use SSL Listen Hosts, you need to setup a key and keystore. This can be done by running something like the following command:
 
-bc. keytool -genkey -validity 365 -keystore "keystore.ks" -storepass "storePassword" -keypass "keyPassword" -alias "default" -dname "CN=Dataforce's Bouncer, OU=BNC, O=Dataforce, L=Manchester, S=Manchester, C=GB"
+bc. keytool -genkey -validity 365 -keystore "keystore.ks" -storepass "somePassword" -keypass "somePassword" -alias "default" -dname "CN=Dataforce's Bouncer, OU=BNC, O=Dataforce, L=Manchester, S=Manchester, C=GB"
 
 This will attempt to create a new KeyStore called keystore.ks with the password of "storePassword" (or open an existing keystore with the same name/pass) and then It will create a new key called "default" with the password "keyPassword" and the details provided in dname. The key will be valid for 365 days (1 year).
 
@@ -20,10 +20,10 @@ Once you have done this, you need to setup your bouncer config. This is done by 
 
 bc. ssl:
   keystore=keystore.ks
-  storepass=storePassword
-  keypass=keyPassword
+  storepass=somePassword
+  keypass=somePassword
 
-Your keystore will need to be in your config directory or you will need to supply a full path.  Once this is done, DFBnc is ready to allow SSL Listenhosts, simply prepend the port in general.listenhost with a + to make the host ssl.
+Your keystore will need to be in the working directory or you will need to supply a full path.  Once this is done, DFBnc is ready to allow SSL Listenhosts, simply prepend the port in general.listenhost with a + to make the host ssl.
 
 This would create 2 listen hosts, 1 non-ssl (port 33262) and 1 ssl (port 33263) both listening on all interfaces:
 
